@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho Final</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>📮 Blog API</h1>
+        <nav>
+            <button id="btnPosts" class="ativo">Posts</button>
+            <button id="btnUsers">Usuários</button>
+        </nav>
+        <input type="text" id="busca" placeholder="Buscar por nome, e-mail ou ID do post...">
+    </header>
+
+    <p id="contador">Carregando...</p>
+
+    <main>
+        <section id="viewPosts"><div id="gridPosts" class="grid"></div></section>
+
+        <section id="viewUsers" class="hidden"><div id="listaUsers" class="lista-users"></div></section>
+
+        <section id="viewDetalhe" class="hidden">
+            <button id="btnVoltar">← Voltar</button>
+        <div id="detalhe"></div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
